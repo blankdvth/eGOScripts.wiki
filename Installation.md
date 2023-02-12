@@ -19,4 +19,4 @@ Note: These scripts are developed and tested on FireFox, however should work acr
 4. When clicked, TamperMonkey should open a page prompting you to install the script. Click the Install button
 5. You are done! You may want to head over to the [Configuration](https://github.com/blankdvth/eGOScripts/wiki/Configuration) page
 
-Note: In Step 4; if you are prompted to save the file or TamperMonkey doesn't open, something may be wrong. Verify that you have TamperMonkey installed and that it is enabled, and if the issue persists [open a bug report](https://github.com/blankdvth/eGOScripts/issues/new?assignees=&labels=bug%2Ctriage&template=bug-report.yml).
+Note: In Step 4; if you are prompted to save the file or TamperMonkey doesn't open, something may be wrong. Verify that you have TamperMonkey installed and that it is enabled, and if the issue persists, [open a bug report](https://github.com/blankdvth/eGOScripts/issues/new?assignees=&labels=bug%2Ctriage&template=bug-report.yml).
