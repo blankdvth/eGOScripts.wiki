@@ -1,7 +1,7 @@
-# Autoselect Indexes
 *Autoselect indexes are used in the MAUL Enhancement script to automatically select the Division and Game ID Type when adding a ban. This page documents how to find those indexes so that you can configure it.*
 
 ---
+# Autoselect Indexes
 
 There are multiple ways to find the indexes for dropdown options, however I'll be going over the easiest one here.
 
