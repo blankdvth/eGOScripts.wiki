@@ -1,1 +1,22 @@
-This page needs to be created
+[**Source Code**](https://github.com/blankdvth/eGOScripts/blob/master/src/EGO%20MAUL%20Enhancement.ts)
+
+---
+
+*As of v4.0.1*
+
+## Sites
+- https://maul.edgegamers.com
+
+## Features
+\*\* = User Configurable | \* = User Configurable (to a small extent)
+- Adds a GameME button next to Source IDs on user profiles
+- Adds presets to Add Ban and Edit Ban**
+- Adds utility buttons to the Edit Ban page
+- Automatically selects the Divison and Game ID Type when adding a ban**
+- Converts Admins Online to hyperlinks (in most cases)
+- Converts old edge-gamers.com/showthread links to current ones in MAUL User Notes
+- Converts URLs in ban notes to hyperlinks
+
+## Permissions
+- Storage (`GM_getValue`/`GM_setValue`): Used for storing user config and persistent variables
+- Remote Resources (`GM_getResourceText`): Used to access a list of admin IDs (stored in this repo)
