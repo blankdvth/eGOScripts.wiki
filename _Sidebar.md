@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Installation](Installation)
+- [Configuration](Configuration)
+    - [Autoselect Indexes](Autoselect Indexes)
+    - [Config Presets](Config Presets)
+    - [On Hold Templates](On Hold Templates)
