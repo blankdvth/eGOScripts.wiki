@@ -1,4 +1,4 @@
-**MAUL Config Presets are used to add presets that can be used when adding or editing a ban. This can autofill options like the handle, reason, length, notes, and others.*
+*MAUL Config Presets are used to add presets that can be used when adding or editing a ban. This can autofill options like the handle, reason, length, notes, and others.*
 
 ---
 
