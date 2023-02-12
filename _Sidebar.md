@@ -6,3 +6,5 @@
     - MAUL
         - [Autoselect Indexes](Autoselect-Indexes)
         - [Config Presets](Config-Presets)
+- [Frequently Asked Questions](FAQ)
+    - [Porting from Legacy Install](Porting-from-Legacy-Install)
