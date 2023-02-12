@@ -1,5 +1,9 @@
 [**Source Code**](https://github.com/blankdvth/eGOScripts/blob/master/src/EGO%20Forum%20Enhancement.ts)
 
+---
+
+*As of v4.2.1*
+
 ## Sites
 - https://edgegamers.com
 
