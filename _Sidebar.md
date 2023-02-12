@@ -1,4 +1,8 @@
 - [Home](Home)
+    - [Forums](Forums)
+    - [MAUL](MAUL)
+    - [GameME](GameME)
+    - [Ad Resize](Ad-Resize)
 - [Installation](Installation)
 - [Configuration](Configuration)
     - Forums
