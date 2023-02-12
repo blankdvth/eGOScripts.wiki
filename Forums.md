@@ -1,1 +1,25 @@
-This page needs to be created
+[**Source Code**](https://github.com/blankdvth/eGOScripts/blob/master/src/EGO%20Forum%20Enhancement.ts)
+
+## Sites
+- https://edgegamers.com
+
+## Features
+\*\* = User Configurable | \* = User Configurable (to a small extent)
+- Adds `Move to Completed` buttons in various forums**
+- Adds a `List Bans` button to Report & Contest threads, and a `Lookup ID` button if it cannot be auto-detected
+- Adds a `Trash Thread` button
+- Adds a button to find the Issue Reason on awards
+- Adds a MAUL button to user profiles and tooltips
+- Adds a shortcut to the MAUL Bans page*
+- Adds a watermark to Leadership forums*
+- Adds additional links to the navigation bar**
+- Adds templates to the Member Services On Hold prompt**
+- Adds the Moderator Trash Bin to the forums list
+- Automatically re-authenthicates with MAUL**
+- Block the signatures of certain users from loading**
+- Increases the size of the "explain" box in the Member Services On Hold prompt
+
+## Permissions
+- Storage (`GM_getValue`/`GM_setValue`): Used for storing user config and persistent variables
+- HTTP Requests (`GM_xmlhttpRequest`): Used to periodically and automatically re-authenticate with MAUL
+
