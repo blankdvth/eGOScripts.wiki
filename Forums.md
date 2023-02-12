@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.2.1*
+*As of v4.2.3*
 
 ## Sites
 - https://edgegamers.com
