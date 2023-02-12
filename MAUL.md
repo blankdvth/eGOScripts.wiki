@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.0.1*
+*As of v4.1.0*
 
 ## Sites
 - https://maul.edgegamers.com
@@ -15,6 +15,7 @@
 - Automatically selects the Divison and Game ID Type when adding a ban**
 - Converts Admins Online to hyperlinks (in most cases)
 - Converts old edge-gamers.com/showthread links to current ones in MAUL User Notes
+- Converts Steam ID 64 in ban notes to hyperlinks (to List Bans)
 - Converts URLs in ban notes to hyperlinks
 
 ## Permissions
