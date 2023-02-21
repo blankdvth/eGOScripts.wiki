@@ -2,7 +2,7 @@
 
 ---
 
-*As of v.2.0.0*
+*As of v2.0.0*
 
 ## Sites
 - `http*://*.gameme.com/*chat*`
