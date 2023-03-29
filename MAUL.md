@@ -14,9 +14,10 @@
 - Adds utility buttons to the Edit Ban page
 - Automatically selects the Divison and Game ID Type when adding a ban**
 - Converts Admins Online to hyperlinks (in most cases)
-- Converts old edge-gamers.com/showthread links to current ones in MAUL User Notes
 - Converts Steam ID 64 in ban notes to hyperlinks (to List Bans)
-- Converts URLs in ban notes to hyperlinks
+- Converts URLs in ban notes and profile notes to hyperlinks
+- Converts old edge-gamers.com/showthread links to current ones in MAUL User Notes
+- Converts unlinked Steam IDs to links that show all bans for that account
 
 ## Permissions
 - Storage (`GM_getValue`/`GM_setValue`): Used for storing user config and persistent variables
