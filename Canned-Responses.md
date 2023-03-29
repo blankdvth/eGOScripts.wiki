@@ -22,7 +22,7 @@ Categories will be shown left to right in the order they are configured, as well
 
 `===` is used as a separator for configs, they are needed at the very bottom of configs, however only needs to be put at the top once (for the first config), otherwise they can be omitted. Ensure that `===` is not used in your content at the start of a line (it is okay to put this in the middle, or after a space at the start of the line).
 
-For example, if I wanted to have two templates:
+For example, if I wanted to have two templates to greet people:
 ```
 ===
 - Say Hello
@@ -36,3 +36,6 @@ Good morning!
 ```
 
 (note: having two separators on separate lines in the middle is accepted as well)
+
+## Placeholders
+SoonTM
