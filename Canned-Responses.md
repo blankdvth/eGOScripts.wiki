@@ -38,4 +38,22 @@ Good morning!
 (note: having two separators on separate lines in the middle is accepted as well)
 
 ## Placeholders
-SoonTM
+### Using Placeholders
+Placeholders can be used in your canned response text by placing the name of a placeholder in triple curved brackets. For example, `{{{username}}}` would be replaced with your own username. Make sure there are no extra spaces. You are free to use curly braces in your text so long as they don't exactly match an existing placeholder (if it does, just add a zero width space or something similar).
+
+Revisiting the example config above, we can make it a bit more customized now:
+```
+===
+- Say Hello
+- Greetings
+Hello there, {{{op mention}}}!
+===
+- Say Good Morning
+- Greetings
+Good morning {{{op mention}}}!
+===
+```
+
+### Available Placeholders
+- **`username`**: your own username
+- **`op username`**: username of the poster of the thread
