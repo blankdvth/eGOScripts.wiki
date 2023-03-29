@@ -7,6 +7,7 @@
 - [Configuration](Configuration)
     - Forums
         - [On Hold Templates](On-Hold-Templates)
+        - [Canned Responses](Canned-Responses)
     - MAUL
         - [Autoselect Indexes](Autoselect-Indexes)
         - [Config Presets](Config-Presets)
