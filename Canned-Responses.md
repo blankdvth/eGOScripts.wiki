@@ -57,3 +57,6 @@ Good morning {{{op mention}}}!
 ### Available Placeholders
 - **`username`**: your own username
 - **`op username`**: username of the poster of the thread
+
+Have a placeholder you want to suggestion? [Open an issue](https://github.com/blankdvth/eGOScripts/issues/new/choose)!  
+I am considering adding some form of basic data modification (trim, regex matches, basic logic, etc) to placeholders, although that's likely to be in the distance future.
