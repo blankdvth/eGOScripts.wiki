@@ -46,11 +46,11 @@ Revisiting the example config above, we can make it a bit more customized now:
 ===
 - Say Hello
 - Greetings
-Hello there, {{{op mention}}}!
+Hello there, @{{{op username}}}!
 ===
 - Say Good Morning
 - Greetings
-Good morning {{{op mention}}}!
+Good morning @{{{op username}}}!
 ===
 ```
 
