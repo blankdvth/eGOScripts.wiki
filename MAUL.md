@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.3.2*
+*As of v4.3.4*
 
 ## Sites
 - https://maul.edgegamers.com
@@ -14,7 +14,7 @@
 - Adds utility buttons to the Edit Ban page
 - Automatically selects the Divison and Game ID Type when adding a ban**
 - Converts Admins Online to hyperlinks (in most cases)
-- Converts Steam ID 64 in ban notes to hyperlinks (to List Bans)
+- Converts Steam ID 64 in ban notes to hyperlinks (to List Bans)*
 - Converts URLs in ban notes and profile notes to hyperlinks
 - Converts old edge-gamers.com/showthread links to current ones in MAUL User Notes
 - Converts unlinked Steam IDs to links that show all bans for that account
