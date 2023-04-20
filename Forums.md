@@ -11,7 +11,7 @@
 \*\* = User Configurable | \* = User Configurable (to a small extent)
 - Adds `Move to Completed` buttons**
 - Adds a MAUL button to user profiles and tooltips
-- Adds a `Add Ban` button to report threads
+- Adds a `Add Ban` button to report threads *(requires MAUL>=4.4.0)*
 - Adds a `List Bans` button to Report & Contest threads, and a `Lookup ID` button if it cannot be auto-detected
 - Adds a `Trash Thread` button
 - Adds a button to find the Issue Reason on awards
