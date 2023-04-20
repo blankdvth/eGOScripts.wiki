@@ -2,15 +2,16 @@
 
 ---
 
-*As of v4.4.0*
+*As of v4.6.1*
 
 ## Sites
 - https://edgegamers.com
 
 ## Features
 \*\* = User Configurable | \* = User Configurable (to a small extent)
-- Adds `Move to Completed` buttons in various forums**
+- Adds `Move to Completed` buttons**
 - Adds a MAUL button to user profiles and tooltips
+- Adds a `Add Ban` button to report threads
 - Adds a `List Bans` button to Report & Contest threads, and a `Lookup ID` button if it cannot be auto-detected
 - Adds a `Trash Thread` button
 - Adds a button to find the Issue Reason on awards
@@ -20,10 +21,12 @@
 - Adds canned responses (templates) to all threads**
 - Adds templates to the Member Services On Hold prompt**
 - Adds the Moderator Trash Bin to the forums list
+- Automatically fill in the next number in Counting to a Million**
 - Automatically mention OP in certain subforums**
 - Automatically re-authenthicates with MAUL**
 - Block the signatures of certain users from loading**
 - Increases the size of the "explain" box in the Member Services On Hold prompt
+- Remove links from navigation bar**
 
 ## Permissions
 - Storage (`GM_getValue`/`GM_setValue`): Used for storing user config and persistent variables
