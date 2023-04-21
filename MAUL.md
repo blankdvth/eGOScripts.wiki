@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.5.0*
+*As of v4.5.1*
 
 ## Sites
 - https://maul.edgegamers.com
