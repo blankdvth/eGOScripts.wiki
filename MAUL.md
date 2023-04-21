@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.4.0*
+*As of v4.5.0*
 
 ## Sites
 - https://maul.edgegamers.com
@@ -18,6 +18,7 @@
 - Converts URLs in ban notes and profile notes to hyperlinks
 - Converts old edge-gamers.com/showthread links to current ones in MAUL User Notes
 - Converts unlinked Steam IDs to links that show all bans for that account
+- Flag bans based on fields**
 
 ## Permissions
 - Storage (`GM_getValue`/`GM_setValue`): Used for storing user config and persistent variables
