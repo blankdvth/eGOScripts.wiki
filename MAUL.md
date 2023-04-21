@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.5.1*
+*As of v4.5.2*
 
 ## Sites
 - https://maul.edgegamers.com
@@ -23,3 +23,4 @@
 ## Permissions
 - Storage (`GM_getValue`/`GM_setValue`): Used for storing user config and persistent variables
 - Remote Resources (`GM_getResourceText`): Used to access a list of admin IDs (stored in this repo)
+- Unsafe Window (`unsafeWindow`): Used to add additional utility functions to the console for the user
