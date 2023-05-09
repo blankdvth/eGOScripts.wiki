@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.6.1*
+*As of v4.7.1*
 
 ## Sites
 - https://edgegamers.com
@@ -11,10 +11,9 @@
 \*\* = User Configurable | \* = User Configurable (to a small extent)
 - Adds `Move to Completed` buttons**
 - Adds a MAUL button to user profiles and tooltips
-- Adds a `Add Ban` button to report threads *(requires MAUL>=4.4.0)*
+- Adds a `Add Ban` button to report threads *(requires MAUL>=4.6.1)*
 - Adds a `List Bans` button to Report & Contest threads, and a `Lookup ID` button if it cannot be auto-detected
 - Adds a `Trash Thread` button
-- Adds a button to find the Issue Reason on awards
 - Adds a shortcut to the MAUL Bans page*
 - Adds a watermark to Leadership forums*
 - Adds additional links to the navigation bar**
@@ -25,6 +24,7 @@
 - Automatically mention OP in certain subforums**
 - Automatically re-authenthicates with MAUL**
 - Block the signatures of certain users from loading**
+- Customize the link of the logo**
 - Increases the size of the "explain" box in the Member Services On Hold prompt
 - Remove links from navigation bar**
 
