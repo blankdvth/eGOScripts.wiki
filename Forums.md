@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.7.1*
+*As of v4.8.0*
 
 ## Sites
 - https://edgegamers.com
@@ -23,6 +23,7 @@
 - Automatically fill in the next number in Counting to a Million**
 - Automatically mention OP in certain subforums**
 - Automatically re-authenthicates with MAUL**
+- Automatically retrieves and displays ban information for appeals**
 - Block the signatures of certain users from loading**
 - Customize the link of the logo**
 - Increases the size of the "explain" box in the Member Services On Hold prompt
