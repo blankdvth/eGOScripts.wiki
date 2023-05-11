@@ -31,7 +31,7 @@
 
 ## Permissions
 - Storage (`GM_getValue`/`GM_setValue`): Used for storing user config and persistent variables
-- HTTP Requests (`GM_xmlhttpRequest`): Used to send requests to MAUL
+- HTTP Requests (`GM_xmlhttpRequest`): Used to send requests to MAUL and lookup vanity URLs
 
 ## Connects
 - `maul.edgegamers.com`: Used to perform MAUL related functions
