@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.8.0*
+*As of v4.9.4*
 
 ## Sites
 - https://edgegamers.com
@@ -35,3 +35,4 @@
 
 ## Connects
 - `maul.edgegamers.com`: Used to perform MAUL related functions
+- `api.findsteamid.com`: Used to lookup vanity URLs
