@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.9.4*
+*As of v4.10.0*
 
 ## Sites
 - https://edgegamers.com
@@ -17,6 +17,7 @@
 - Adds a shortcut to the MAUL Bans page*
 - Adds a watermark to Leadership forums*
 - Adds additional links to the navigation bar**
+- Adds approve and unapprove buttons to threads & posts
 - Adds canned responses (templates) to all threads**
 - Adds templates to the Member Services On Hold prompt**
 - Adds the Moderator Trash Bin to the forums list
