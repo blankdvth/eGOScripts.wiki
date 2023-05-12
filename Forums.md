@@ -2,7 +2,7 @@
 
 ---
 
-*As of v4.10.0*
+*As of v4.11.1*
 
 ## Sites
 - https://edgegamers.com
@@ -10,6 +10,7 @@
 ## Features
 \*\* = User Configurable | \* = User Configurable (to a small extent)
 - Adds `Move to Completed` buttons**
+- Adds a button to the post box that can automatically post an unapproved reply*
 - Adds a MAUL button to user profiles and tooltips
 - Adds a `Add Ban` button to report threads *(requires MAUL>=4.6.1)*
 - Adds a `List Bans` button to Report & Contest threads, and a `Lookup ID` button if it cannot be auto-detected
